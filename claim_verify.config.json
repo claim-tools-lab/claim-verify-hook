@@ -1,0 +1,14 @@
+{
+  "lang": "en",
+  "claim_words": {
+    "en": ["done", "fixed", "completed", "resolved", "all tests pass", "works now", "implemented"],
+    "ko": ["완료", "고쳤", "수정했", "해결", "구현했", "통과"]
+  },
+  "evidence": {
+    "test": {"bash": "pytest|unittest|npm (run )?test|cargo test|go test|jest|vitest"},
+    "run": {"bash": "."},
+    "read": {"tools": ["Read", "Grep", "Glob"]},
+    "diff": {"bash": "git (diff|status|log|show)"},
+    "edit": {"tools": ["Edit", "Write", "MultiEdit"]}
+  }
+}
